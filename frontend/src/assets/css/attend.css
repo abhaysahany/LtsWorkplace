@@ -1,0 +1,569 @@
+.punchin-btn {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  font-size: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.timer {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  box-shadow:
+    inset 0 2px 10px rgba(0, 0, 0, 0.2),
+    0 8px 32px rgba(31, 38, 135, 0.37);
+}
+
+.timer-text {
+  font-size: 4rem;
+  font-family: "Courier New", monospace;
+  letter-spacing: 3px;
+  font-weight: 900;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.punch-out-btn {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  font-size: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  cursor: not-allowed;
+}
+
+/* Monthly Calendar Styles */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.attendance-card {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  min-height: 140px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.attendance-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.attendance-card.bg-success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+}
+
+.attendance-card.bg-success:hover {
+  box-shadow: 0 8px 16px rgba(40, 167, 69, 0.3);
+}
+
+.attendance-card.bg-danger {
+  background: linear-gradient(135deg, #dc3545 0%, #fd7e14 100%);
+}
+
+.attendance-card.bg-danger:hover {
+  box-shadow: 0 8px 16px rgba(220, 53, 69, 0.3);
+}
+
+.attendance-card.bg-warning {
+  background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+  color: #333 !important;
+}
+
+.attendance-card.bg-warning:hover {
+  box-shadow: 0 8px 16px rgba(255, 193, 7, 0.3);
+}
+
+.attendance-card.bg-warning .day-number {
+  color: #333;
+}
+
+.attendance-card.bg-warning .status-badge {
+  color: #333;
+}
+
+.attendance-card.bg-warning .hours-info {
+  color: #333;
+}
+
+.attendance-card.bg-secondary {
+  background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+}
+
+.attendance-card.bg-secondary:hover {
+  box-shadow: 0 8px 16px rgba(108, 117, 125, 0.3);
+}
+
+.attendance-card.bg-white {
+  background: #f8f9fa;
+  border-color: #dee2e6 !important;
+}
+
+.attendance-card.card-body {
+  padding: 1rem;
+}
+
+.day-number {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.status-badge {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.hours-info {
+  margin-top: 0.5rem;
+}
+
+/* Responsive Calendar */
+@media (max-width: 992px) {
+  .calendar-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .attendance-card {
+    min-height: 120px;
+  }
+
+  .day-number {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .calendar-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .attendance-card {
+    min-height: 100px;
+  }
+
+  .day-number {
+    font-size: 1rem;
+  }
+
+  .status-badge {
+    font-size: 0.8rem;
+  }
+
+  .hours-info {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .calendar-grid {
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: 0.5rem;
+  }
+
+  .attendance-card {
+    min-height: 80px;
+  }
+
+  .day-number {
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem !important;
+  }
+
+  .status-badge {
+    font-size: 0.7rem;
+    margin-bottom: 0.25rem !important;
+  }
+
+  .hours-info {
+    font-size: 0.75rem;
+  }
+}
+
+/* Leave Form Styles */
+.upload-area {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  background-color: #e7f3ff !important;
+  border-color: #0c63e4 !important;
+}
+
+.upload-area label {
+  cursor: pointer;
+  display: block;
+}
+
+.leave-balance {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-label {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #212529;
+}
+
+.text-danger {
+  color: #dc3545 !important;
+}
+
+.invalid-feedback {
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0c63e4;
+  box-shadow: 0 0 0 0.2rem rgba(12, 99, 228, 0.25);
+}
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.badge {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.65rem;
+}
+
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.2em;
+}
+
+/* Responsive Leave Form */
+@media (max-width: 768px) {
+  .col-lg-4,
+  .col-lg-8 {
+    margin-bottom: 1rem;
+  }
+
+  .upload-area {
+    padding: 2rem 1rem !important;
+  }
+
+  form textarea {
+    font-size: 1rem;
+  }
+}
+
+/* PrimeReact DataTable Customization */
+.p-datatable {
+  border: none;
+  border-radius: 0.375rem;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  color: #212529;
+  font-weight: 600;
+  padding: 1rem;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  border-color: #dee2e6;
+  padding: 0.75rem 1rem;
+}
+
+.p-datatable .p-datatable-tbody > tr:hover {
+  background-color: #f8f9fa;
+}
+
+.p-datatable-striped .p-datatable-tbody > tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+.p-datatable-striped .p-datatable-tbody > tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.p-paginator {
+  border-top: 1px solid #dee2e6;
+  padding: 1rem;
+  background-color: #fff;
+}
+
+.p-paginator .p-paginator-bottom {
+  background-color: #f8f9fa;
+}
+
+.p-inputtext {
+  border-color: #dee2e6;
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.p-inputtext:focus {
+  border-color: #0c63e4;
+  box-shadow: 0 0 0 0.2rem rgba(12, 99, 228, 0.25);
+}
+
+.pi-search::before {
+  color: #6c757d;
+}
+
+.p-tag {
+  border-radius: 0.25rem;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.p-tag.p-tag-success {
+  background-color: #198754;
+  color: #fff;
+}
+
+.p-tag.p-tag-danger {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.p-tag.p-tag-warning {
+  background-color: #ffc107;
+  color: #000;
+}
+
+.p-tag.p-tag-info {
+  background-color: #0dcaf0;
+  color: #000;
+}
+
+.p-tag.p-tag-primary {
+  background-color: #0c63e4;
+  color: #fff;
+}
+
+.p-badge {
+  background-color: #0c63e4;
+  color: #fff;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.p-badge.p-badge-danger {
+  background-color: #dc3545;
+}
+
+.p-badge.p-badge-info {
+  background-color: #0dcaf0;
+  color: #000;
+}
+
+.p-button {
+  border-radius: 0.375rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.p-button-sm {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.75rem;
+}
+
+.p-button-outlined {
+  border: 1px solid #dee2e6;
+  color: #0c63e4;
+}
+
+.p-button-outlined:hover {
+  background-color: #f8f9fa;
+  border-color: #0c63e4;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  vertical-align: middle;
+}
+
+.p-datatable-expand-row-icon {
+  cursor: pointer;
+  text-align: center;
+}
+
+/* Responsive DataTable */
+@media (max-width: 768px) {
+  .p-datatable {
+    font-size: 0.85rem;
+  }
+
+  .p-datatable .p-datatable-thead > tr > th,
+  .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.5rem;
+  }
+
+  .p-inputtext {
+    width: 100% !important;
+    max-width: 100%;
+  }
+}
+
+/* Task Management Table Styles */
+.progress {
+  background-color: #e9ecef;
+  border-radius: 0.375rem;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  transition: width 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.progress-bar.bg-success {
+  background-color: #198754 !important;
+}
+
+.progress-bar.bg-warning {
+  background-color: #ffc107 !important;
+  color: #000;
+}
+
+.progress-bar.bg-danger {
+  background-color: #dc3545 !important;
+}
+
+.progress-bar.bg-info {
+  background-color: #0dcaf0 !important;
+  color: #000;
+}
+
+.task-overdue {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.task-header-button {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.p-button-success .p-button-label {
+  color: #fff;
+}
+
+.p-button.p-button-success {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+.p-button.p-button-success:hover {
+  background-color: #157347;
+  border-color: #157347;
+}
+
+.p-button.p-button-warning {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: #000;
+}
+
+.p-button.p-button-warning:hover {
+  background-color: #ffb800;
+  border-color: #ffb800;
+}
+
+.p-button.p-button-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.p-button.p-button-danger:hover {
+  background-color: #bb2d3b;
+  border-color: #bb2d3b;
+}
+
+/* Task Table Specific Styles */
+.task-name-cell {
+  font-weight: 500;
+  color: #212529;
+}
+
+.task-hours-badge {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.task-assigned-staff {
+  color: #0c63e4;
+  font-weight: 500;
+}
+
+/* Responsive Task Table */
+@media (max-width: 1200px) {
+  .task-header-button {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.75rem 0.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .task-header-button {
+    gap: 0.25rem;
+  }
+
+  .p-inputtext {
+    width: 100% !important;
+    max-width: 100%;
+  }
+
+  .p-button.p-button-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.7rem;
+  }
+
+  .progress {
+    height: 15px;
+  }
+
+  .progress-bar {
+    font-size: 0.65rem;
+  }
+}

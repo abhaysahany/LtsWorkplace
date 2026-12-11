@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+@import "./variables/variables";
+
+// Import Bootstrap source files (Required file)
+@import "../libs/bootstrap/scss/bootstrap.scss";
+
+@import "./variables/theme-variables";
+
+// Scrollbar style (Required file)
+@import "../libs/simplebar/dist/simplebar.css";
+
+// Tabler Icons style
+@import "../css/icons/tabler-icons/tabler-icons.css";
+
+// Theme Layouts style (Required file)
+@import "./layouts/sidebar";
+@import "./layouts/header";
+@import "./layouts/layouts";
+
+// Component style (Required file)
+
+@import "./component/reboot";
+@import "./component/card";
+
+// Utilities style (Required file)
+@import "./utilities/icon-size";
+
+// Pages style (Required file)
+@import "./pages/dashboard1";
+
+// PrimeReact DataTable gridlines fix
+.p-datatable-gridlines {
+  border: 1px solid #dee2e6 !important;
+}
+
+.p-datatable-gridlines .p-datatable-thead > tr > th {
+  border: 1px solid #dee2e6 !important;
+  border-bottom: 1px solid #dee2e6 !important;
+}
+
+.p-datatable-gridlines .p-datatable-tbody > tr > td {
+  border: 1px solid #dee2e6 !important;
+  border-bottom: 1px solid #dee2e6 !important;
+}
+
+.p-datatable-gridlines .p-datatable-tbody > tr {
+  border: none !important;
+}
+
+// Ensure gridlines display on cells
+.p-datatable.p-datatable-gridlines .p-datatable-tbody > tr > td {
+  border-color: #dee2e6 !important;
+  border-style: solid !important;
+  border-width: 1px !important;
+}
+
+.p-datatable.p-datatable-gridlines .p-datatable-thead > tr > th {
+  border-color: #dee2e6 !important;
+  border-style: solid !important;
+  border-width: 1px !important;
+}
