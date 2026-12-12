@@ -35,6 +35,9 @@ import CreateProject from "./components/pages/projects/CreateProject";
 import EditProject from "./components/pages/projects/EditProject";
 import HostingDetails from "./components/pages/hostings/HostingDetails";
 import DomainDetails from "./components/pages/hostings/DomainDetails";
+import AllMembers from "./components/pages/members/AllMembers";
+import MemberDetails from "./components/pages/members/MemberDetails";
+import MyList from "./components/pages/members/MyList";
 function App() {
   return (
     <BrowserRouter>
@@ -307,6 +310,31 @@ function App() {
           element={
             <AuthMiddleware>
               <DomainDetails />
+            </AuthMiddleware>
+          }
+        />
+
+        <Route
+          path="/members/all-members"
+          element={
+            <AuthMiddleware>
+              <AllMembers />
+            </AuthMiddleware>
+          }
+        />
+        <Route
+          path="/members/my-list"
+          element={
+            <AuthMiddleware>
+              <MyList />
+            </AuthMiddleware>
+          }
+        />
+        <Route
+          path="/members/member-details/:id"
+          element={
+            <AuthMiddleware>
+              <MemberDetails />
             </AuthMiddleware>
           }
         />

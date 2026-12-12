@@ -217,3 +217,18 @@ export const updateDomain = (data, id) =>
 export const deleteDomain = (id) =>
   axios.delete(apiUrl + "/staff-delete-domain/" + id, { headers: getHeaders() });
 
+
+export const getAllMembers = (params) =>
+  axios.get(apiUrl + "/all-members", { headers: getHeaders(), params });
+
+export const getMyMembers = (params) =>
+  axios.get(apiUrl + "/my-members", { headers: getHeaders(), params });
+
+export const addMemberToMe = (id) =>
+  axios.post(apiUrl + "/all-members/" + id + "/add", {}, { headers: getHeaders() });
+
+export const deleteMember = (id) =>
+  axios.delete(apiUrl + "/all-members/" + id, { headers: getHeaders() });
+
+export const getMemberDetails = (id) =>
+  axios.get(apiUrl + "/all-members/" + id, { headers: getHeaders() });

@@ -20,6 +20,7 @@ use App\Http\Controllers\StaffController;
 use App\Http\Controllers\TaskController;
 use App\Http\Controllers\ThemeController;
 use App\Http\Controllers\UserController;
+use App\Http\Controllers\UserDataController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -223,6 +224,13 @@ Route::middleware('auth:staff-api')->group(function () {
     Route::get('/staff-hosting/{id}', [HostingController::class, 'show']);
     Route::put('/staff-update-hosting/{id}', [HostingController::class, 'update']);
     Route::delete('/staff-delete-hosting/{id}', [HostingController::class, 'destroy']);
+
+    // All members (user_datas)
+    Route::get('/all-members', [UserDataController::class, 'index']);
+    Route::get('/my-members', [UserDataController::class, 'myMembers']);
+    Route::get('/all-members/{id}', [UserDataController::class, 'show']);
+    Route::post('/all-members/{id}/add', [UserDataController::class, 'addMember']);
+    Route::delete('/all-members/{id}', [UserDataController::class, 'destroy']);
 
     Route::get('/staff-domains', [DomainController::class, 'index']);
     Route::post('/staff-create-domain', [DomainController::class, 'store']);
