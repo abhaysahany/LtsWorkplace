@@ -1,8 +1,9 @@
-// export const apiUrl = "http://127.0.0.1:8000/api";
-// export const imageUrl = "http://127.0.0.1:8000/uploads/staff/";
+export const apiUrl = "http://127.0.0.1:8000/api";
+export const imageUrl = "http://127.0.0.1:8000/uploads/staff/";
 
-export const apiUrl = "https://webservices.ltsworkplace.online/api";
-export const imageUrl = "https://ltsworkplace.online/uploads/staff/";
+// LIVE (uncomment before building for production)
+// export const apiUrl = "https://webservices.ltsworkplace.online/api";
+// export const imageUrl = "https://ltsworkplace.online/uploads/staff/";
 
 // Getter functions to dynamically read from localStorage
 export const getStaffData = () => {

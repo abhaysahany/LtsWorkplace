@@ -96,6 +96,31 @@ function Sidebar() {
                   icon="solar:menu-dots-linear"
                   className="mini-icon"
                 ></iconify-icon>
+                <span className="hide-menu">Marketing</span>
+              </li>
+
+              <li className="sidebar-item">
+                <Link className="sidebar-link" to="/members/all-members">
+                  <iconify-icon icon="solar:users-group-rounded-line-duotone"></iconify-icon>
+                  <span className="hide-menu">All Members</span>
+                </Link>
+              </li>
+
+              <li className="sidebar-item">
+                <Link className="sidebar-link" to="/members/my-list">
+                  <iconify-icon icon="solar:checklist-minimalistic-line-duotone"></iconify-icon>
+                  <span className="hide-menu">My List</span>
+                </Link>
+              </li>
+
+              <li>
+                <span className="sidebar-divider lg"></span>
+              </li>
+              <li className="nav-small-cap">
+                <iconify-icon
+                  icon="solar:menu-dots-linear"
+                  className="mini-icon"
+                ></iconify-icon>
                 <span className="hide-menu">Attendence Section</span>
               </li>
 
